@@ -1,0 +1,21 @@
+# Arquivos compilados do Rust
+rust_project/target/
+
+# Arquivos compilados do C++
+cpp_project/*.exe
+cpp_project/*.obj
+cpp_project/*.pdb
+cpp_project/build/
+
+# Arquivos temporários do Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Arquivos de log
+*.log
+
+# Arquivos de backup
+*.bak
+*.swp
+*.tmp
