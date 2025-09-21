@@ -1,21 +1,38 @@
-# Arquivos compilados do Rust
-rust_project/target/
+# Binários compilados
+*.exe
+*.obj
+*.pdb
+*.d
 
-# Arquivos compilados do C++
-cpp_project/*.exe
-cpp_project/*.obj
-cpp_project/*.pdb
-cpp_project/build/
+# Diretórios de build
+target/
+debug/
+build/
 
-# Arquivos temporários do Windows
-Thumbs.db
-ehthumbs.db
-Desktop.ini
+# Arquivos de cache
+CACHEDIR.TAG
 
-# Arquivos de log
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Logs
 *.log
 
-# Arquivos de backup
-*.bak
+# IDE
+.vscode/
+.idea/
 *.swp
-*.tmp
+*.swo
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Dependências
+node_modules/
+vendor/
+
+# Arquivos de configuração local
+.env
+.env.local
